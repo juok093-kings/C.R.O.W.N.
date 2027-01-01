@@ -7,7 +7,7 @@
 
 Entwickelt von **Juan Scheffler** (12 Jahre) · **CrownDevelopCode** © 2026
 
-[![Download Installer](https://shields.io)](https://bab.si/7ctf)
+[![Download Installer](https://shields.io)]([https://bab.si/7ctf](https://github.com/juok093-kings/C.R.O.W.N./releases/tag/v.27.1.0))
 
 
 </div>
