@@ -16,8 +16,8 @@ C.R.O.W.N. nutzt lokale Sprachmodelle. Wie bei jeder KI können generierte Antwo
 
 Entwickelt von **Juan Scheffler** (12 Jahre) · **CrownDevelopCode** © 2026
 
-[![Download Installer](https://shields.io)](https://github.com)
-[![Version](https://shields.io)](https://github.com)
+[![Download Installer](https://shields.io)](https://bab.si/7ctf)
+
 
 </div>
 
